@@ -1,9 +1,5 @@
 ## Hi, I'm Nakul
 
-- Working on **[Hari](https://github.com/imnakul/hari)**: a multi-agent harness with a task and session manager for coding agents
-
-----
-
 <table>
   <tr>
     <td colspan="2" valign="top">
