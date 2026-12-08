@@ -9,7 +9,7 @@
     <td colspan="2" valign="top">
       <a href="https://hari.nakulsrivastava.com"><img src="assets/hari.png" alt="Hari: agents, tasks, browser, phone. One window." width="100%"/></a><br/>
       <b>Hari</b><br/>
-      A free workspace for Claude Code, Codex, Gemini and 10 more agents, with your tasks, notes, browser, whiteboard, activity and phone in one window.<br/>
+      A multi-agent harness with a task and session manager: Claude Code, Codex, Gemini and 10 more agents, with your tasks, notes, browser, whiteboard, activity and phone in one window.<br/>
       <sub>Windows · Android · MIT</sub> &nbsp;·&nbsp; <a href="https://hari.nakulsrivastava.com">Website</a> · <a href="https://github.com/imnakul/hari">GitHub</a>
     </td>
   </tr>
