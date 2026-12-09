@@ -5,7 +5,7 @@
       <a href="https://hari.nakulsrivastava.com"><img src="assets/hari.png" alt="Hari: agents, tasks, browser, phone. One window." width="100%"/></a><br/>
       <b>Hari</b><br/>
       A multi-agent harness with a task and session manager: Claude Code, Codex, Gemini and 10 more agents, with your tasks, notes, browser, whiteboard, activity and phone in one window.<br/>
-      <sub>Windows · Android · MIT</sub> &nbsp;·&nbsp; <a href="https://hari.nakulsrivastava.com">Website</a> · <a href="https://github.com/imnakul/hari">Repo</a>
+      <sub>Windows · Android · MIT</sub> &nbsp;·&nbsp; <a href="https://hari.nakulsrivastava.com">Website</a> · <a href="https://github.com/imnakul/hari---Multiagent-Harness-with-Task-Session-Manager">Repo</a>
     </td>
   </tr>
   <tr>
@@ -31,7 +31,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://capkit.nakulsrivastava.com"><img src="assets/capkit.png" alt="Capkit" width="100%"/></a><br/>
-      <b>Capkit</b> &nbsp;<img src="https://img.shields.io/badge/Open%20Source-2ea44f?style=flat-square" alt="Open Source" align="absmiddle"/><br/>
+      <b>Capkit</b><br/>
       Lightweight capture toolkit for screenshots, screen recording, showcases and drawing on screen.<br/>
       <sub>Windows</sub> &nbsp;·&nbsp; <a href="https://capkit.nakulsrivastava.com">Website</a> · <a href="https://github.com/imnakul/Capkit">Repo</a>
     </td>
