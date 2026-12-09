@@ -1,4 +1,3 @@
-## Hi, I'm Nakul
 
 <table>
   <tr>
